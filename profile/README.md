@@ -1,22 +1,16 @@
 # Spec-Driven Development & Context Engineering for AI Coding Agents
 
-Archcore is a git-native context layer for AI coding agents. Keep specs, architecture, decisions, rules, and plans in your repository and make the relevant project context available across Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, and other MCP-compatible agents.
+**Archcore is a git-native context layer for AI coding agents.** It keeps your project's specs, decisions, and rules in the repo. Your coding agent reads them before it writes, so it builds by this repo's rules instead of the ones it happens to know.
 
-> Specs define intent. Context preserves understanding. Agents write the code.
+Claude Code · Cursor · Codex CLI · GitHub Copilot · OpenCode · Gemini CLI · any MCP agent
 
 ## Start
 
 ```bash
-curl -fsSL https://archcore.ai/install.sh | bash    # macOS / Linux
-cd your-project && archcore init
+curl -fsSL https://archcore.ai/install.sh | bash   # Windows: irm https://archcore.ai/install.ps1 | iex
+archcore init                                      # in your project
 ```
 
-On Windows: `irm https://archcore.ai/install.ps1 | iex`
+Then ask your agent: `/archcore:plan` before you build, `/archcore:document` as you go, `/archcore:review` before merge.
 
-`archcore init` scaffolds `.archcore/`, detects your coding agents, and wires up hooks and MCP for them.
-
-## Links
-
-- [archcore.ai](https://archcore.ai) — website
-- [docs.archcore.ai](https://docs.archcore.ai) — documentation
-- [Learn](https://archcore.ai/learn/) — reference explainers on project context and context engineering
+[Website](https://archcore.ai) · [Docs](https://docs.archcore.ai) · [Quick start](https://docs.archcore.ai/start/quick-start/) · [Source](https://github.com/archcore-ai/archcore) · [Learn](https://archcore.ai/learn/)
