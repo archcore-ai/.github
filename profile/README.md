@@ -11,6 +11,6 @@ curl -fsSL https://archcore.ai/install.sh | bash   # Windows: irm https://archco
 archcore init                                      # in your project
 ```
 
-Then ask your agent: `/archcore:plan` before you build, `/archcore:document` as you go, `/archcore:review` before merge.
+Then ask your agent: `/archcore:plan` before you build, `/archcore:review` before merge. Between the two you need no command: say "we decided to use X", and the agent records the document.
 
 [Website](https://archcore.ai) · [Docs](https://docs.archcore.ai) · [Quick start](https://docs.archcore.ai/start/quick-start/) · [Source](https://github.com/archcore-ai/archcore) · [Learn](https://archcore.ai/learn/)
